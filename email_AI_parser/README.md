@@ -97,3 +97,5 @@ To process more PDF files:
 3. Run the batch processor to extract structured data from new screenshots
 
 The system is ready for production use and can handle large document collections efficiently.
+
+You must have to use your own Api Key
